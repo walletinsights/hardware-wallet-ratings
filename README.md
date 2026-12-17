@@ -104,6 +104,11 @@ privacy 15%. If security is below 50, the overall score is multiplied by
 | `bitcoin_mode` | `bitcoin_only`, `optional_bitcoin_only` (separate firmware) or `multi_coin` |
 | `shamir_backup`, `passphrase` | SLIP-39 Shamir backup; optional passphrase (25th word) |
 | `wallet_apps` | Third-party wallet apps documented to work with the device, `;`-separated |
+| `signing_erc20_approve` | What the device screen shows for an ERC-20 token approval: `decoded`, `not_decoded`, `phone_only` (no screen), `not_applicable` (Bitcoin-only) or `undocumented` |
+| `signing_eip712` | Same for EIP-712 typed data: `decoded`, `hash_only`, `not_supported`, `phone_only`, `not_applicable` or `undocumented` |
+| `signing_unknown_contract` | What the device does with a contract call it cannot decode: `blocked_until_enabled` (refused until blind signing is on), `warning`, `raw_data`, `phone_only`, `not_applicable` or `undocumented` |
+| `staking_own_app` | Networks the maker documents for staking from the device in its own app (tickers), `;`-separated |
+| `staking_third_party` | Networks the maker's own guides stake through an external app, as `TICKER (app)`, `;`-separated |
 | `updated_at` | Last change to the model's data |
 
 Incident fields are described in `data/security-incidents.json` (`fields`).
